@@ -38,7 +38,7 @@
         <![endif]-->
     </head>
     <body id="mainContainer" onload="javascript:setMenuClass();">
-    <form name="homeForm" method="post" action="/sebiweb/home/HomeAction.do;jsessionid=01C5F188168D3FD84BE37F04AD9715E6" class="form-horizontal" onsubmit="return false;">
+    <form name="homeForm" method="post" action="/sebiweb/home/HomeAction.do;jsessionid=3367014504A9043CB2C37CE7ED993120" class="form-horizontal" onsubmit="return false;">
         <input type="hidden" name="sid" value="2">
         <input type="hidden" name="ssidhidden" value="11" />
         <input type="hidden" name="smidhidden" value="0" />
@@ -319,9 +319,12 @@
                     <div class='form-group'>
                         <div class='two-column-1 sm-two-column-1 bottom_space2'>
                             <span class='kp-dropcap lable_font-1'><label for='txtInputlogin'>Please fill the captcha code</label></span>
-                            <input type='text' id='txtCaptcha_login' readonly class='captcha_text contact-captcha' maxlength='20' onfocus="javascript: disableCopy('txtCaptcha_login');" onmousedown="javascript: DisableRightClick(event);" onkeydown="javascript: DisableRightClick(event);"/>
-                            <input type='button' id='btnrefreshlogin' class='refreshcaptcha' onClick='DrawCaptchaLogin();'/>
-                            <div id='audio'></div><a href="javascript: speakcaptcha('txtCaptcha_login');" title='Text to Speech' style='float: left;'><em class='fa fa-volume-up'></em></a>
+                                <div class="captcha-container">
+                                    <!-- src is set by captchaRefresh('login') when the modal opens -->
+                                    <img id="captchaImageLogin" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="  alt="Login CAPTCHA" width="160" height="50"/>
+                                </div>
+                            <input type='button' id='btnrefreshlogin' class='refreshcaptcha' aria-label='Refresh captcha' onClick='DrawCaptchaLogin();'/>
+                            <a href="javascript:captchaSpeak('login');" id="btnaudiologin" title="Listen to captcha" aria-label="Listen to captcha" style="float: left;"><em class="fa fa-volume-up"></em></a>
                             <div class='cl'>
                                 <input type='text' class='captcha_input' name='cap_login' id='txtInputlogin' maxlength='20' onfocus="javascript: disablePaste('txtInputlogin');" onmousedown="javascript: DisableRightClick(event);" onkeydown="javascript: DisableRightClick(event);" autocomplete="off"/>
                             </div>
@@ -342,6 +345,115 @@
         </div>
     </div>
 </div>
+
+<script type="text/javascript">
+/* ===== Captcha refresh + audio for: login, registration, create password, change password ===== */
+var CAPTCHA_BASE = '/sebiweb/ajax/home/captchaImage.jsp';
+var CAPTCHA_CFG = {
+    login:  { img: 'captchaImageLogin',    input: 'txtInputlogin',    modal: 'loginModal' },
+    reg:    { img: 'captchaImageReg',      input: 'txtInputreg' },
+    pwd:    { img: 'captchaImageCreatPwd', input: 'txtInputCreatePwd' },
+    common: { img: 'captchaImageCommon',   input: 'txtInputcommon',   modal: 'myModal3' }
+};
+var captchaAudioEl = null, captchaLast = {};
+
+function captchaStop()
+{
+    if (captchaAudioEl) { try { captchaAudioEl.pause(); } catch (e) {} captchaAudioEl = null; }
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+    try { if (window.responsiveVoice && responsiveVoice.cancel) responsiveVoice.cancel(); } catch (e) {}
+}
+
+function captchaRefresh(type)
+{
+    var c = CAPTCHA_CFG[type];
+    if (!c) return;
+    var img = document.getElementById(c.img);
+    if (!img) return;
+    var now = new Date().getTime();
+    if (captchaLast[type] && now - captchaLast[type] < 400) return;   // ignore duplicate triggers
+    captchaLast[type] = now;
+    captchaStop();
+    var inp = document.getElementById(c.input);
+    if (inp) inp.value = '';
+    img.src = CAPTCHA_BASE + '?type=' + type + '&new=1&t=' + now;
+}
+
+// Fallback only: read the captcha with the browser voice if the WAV clips are not available
+function captchaSpeakFallback(type)
+{
+    var x = new XMLHttpRequest();
+    x.open('GET', CAPTCHA_BASE + '?type=' + type + '&speak=1&t=' + new Date().getTime(), true);
+    x.onreadystatechange = function ()
+    {
+        if (x.readyState != 4) return;
+        var s = (x.responseText || '').replace(/\s/g, '');
+        if (x.status != 200 || s == '') { alert('Captcha audio is not available. Please refresh the captcha and try again.'); return; }
+        if (window.speechSynthesis && window.SpeechSynthesisUtterance)
+        {
+            window.speechSynthesis.cancel();
+            var u = new SpeechSynthesisUtterance(s.split('').join(', '));
+            u.lang = 'en-GB'; u.rate = 0.8;
+            window.speechSynthesis.speak(u);
+        }
+        else if (window.responsiveVoice) responsiveVoice.speak(s.split('').join(' '), 'UK English Female');
+        else alert('Audio is not supported in this browser.');
+    };
+    x.send(null);
+}
+
+function captchaSpeak(type)
+{
+    var c = CAPTCHA_CFG[type];
+    if (!c || !document.getElementById(c.img)) return;
+    captchaStop();
+    var a = new Audio(CAPTCHA_BASE + '?type=' + type + '&audio=1&t=' + new Date().getTime());
+    a.onerror = function () { captchaAudioEl = null; captchaSpeakFallback(type); };
+    captchaAudioEl = a;
+    var p = a.play();
+    if (p && p.catch) p.catch(function () {});
+}
+
+function captchaWatchModal(type)
+{
+    var c = CAPTCHA_CFG[type];
+    var m = c.modal ? document.getElementById(c.modal) : null;
+    if (!m || !window.MutationObserver) return;
+    var wasOpen = /\b(in|show)\b/.test(m.className);
+    new MutationObserver(function ()
+    {
+        var open = /\b(in|show)\b/.test(m.className);
+        if (open && !wasOpen) captchaRefresh(type);
+        if (!open && wasOpen) captchaStop();
+        wasOpen = open;
+    }).observe(m, { attributes: true, attributeFilter: ['class'] });
+}
+
+function captchaInit()
+{
+    if (window.__captchaInit2) return;
+    window.__captchaInit2 = true;
+    for (var t in CAPTCHA_CFG)
+    {
+        var c = CAPTCHA_CFG[t];
+        if (!document.getElementById(c.img)) continue;
+        if (c.modal) captchaWatchModal(t);   // login / change password: refresh when the modal opens
+        else captchaRefresh(t);              // registration / create password: refresh on page load
+    }
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', captchaInit);
+else captchaInit();
+
+/* old names used by existing code (forgetPassword, checkRegisteration, resetNewPassword ...) */
+function DrawCaptchaLogin()     { captchaRefresh('login'); }
+function DrawCaptchaReg()       { captchaRefresh(document.getElementById('captchaImageReg') ? 'reg' : 'pwd'); }  // create-password page reuses this name
+function DrawCaptchaCreatPwd()  { captchaRefresh('pwd'); }
+function DrawCaptchaCommon()    { captchaRefresh('common'); }
+function speakCaptchaLogin()    { captchaSpeak('login'); }
+function speakCaptchaCommon()   { captchaSpeak('common'); }
+function stopCaptchaSpeech()    { captchaStop(); }
+</script>
+
         <script type='text/javascript' src="https://www.sebi.gov.in/js/jquery-2.2.4.min.js"></script>
         <script type="text/javascript" src="https://www.sebi.gov.in/js/jquery.min.js"></script>
         <script type="text/javascript" src="https://www.sebi.gov.in/js/b_min.js"></script>
