@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:55:38.341Z",
+  "generatedAt": "2026-12-25T03:13:44.332Z",
   "data": {
     "TAXATION_0": {
       "rows": [
@@ -124,7 +124,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151628846,
+      "ts": 1798167063456,
       "ok": true,
       "newCount": 0
     },
@@ -231,7 +231,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151639673,
+      "ts": 1798167075231,
       "ok": true,
       "newCount": 0
     },
@@ -370,7 +370,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151647074,
+      "ts": 1798167083274,
       "ok": true,
       "newCount": 0
     },
@@ -497,13 +497,13 @@
           "isNew": false
         }
       ],
-      "ts": 1798151655961,
+      "ts": 1798167091899,
       "ok": true,
       "newCount": 0
     },
     "TAXATION_4": {
       "rows": [],
-      "ts": 1798151667124,
+      "ts": 1798167102711,
       "ok": true
     },
     "TAXATION_5": {
@@ -649,7 +649,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151671300,
+      "ts": 1798167106989,
       "ok": true,
       "newCount": 0
     },
@@ -657,6 +657,26 @@
       "rows": [
         {
           "sr": 1,
+          "date": "25 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Unrecorded Hotel Booking Receipts Taxable as Business Income, Not Under Section 115BBE: ITAT Indore",
+          "desc": "Case Law Details TaxGuru Citation 2026 taxguru.in 21621 Case Name ACIT Vs Hotel RK Regency (ITAT Indore) Appeal Number Premium Access Date of Judgement/Order Premium Access Related Assessment Year 2018-19 Courts All ITAT, ITAT Indore Subscribe to download. Already Upgraded? Log in. Advertisement (adsbygoogle = window.adsbygoogle || []).push({}); ACIT Vs Hotel RK Regency (ITAT Indore) Summary: The Income Tax Appellate Tribunal (ITAT), Indore Bench, examined the applicability of Sections 69 and 69A read with Section 115BBE of the Income-tax Act, 1961, to additional income surrendered by Hotel RK Regency during survey proceedings for Assessment Year 2018-19. The assessee, a partnership firm engaged in operating a hotel at Bhopal, provided lodging, boarding, restaurant and banquet services. A survey under Section 133A was conducted at its business premises on 29 and 30 January 2018, during which discrepancies relating to cash, unrecorded business receipts and investments in hotel renovation and interior decoration were detected. The assessee voluntarily surrendered aggregate additional income of Rs. 1,92,85,270, comprising excess cash of Rs. 9,40,870, unrecorded business receipts of Rs. 8,44,400 and unexplained investment in renovation, interior work and fixed assets amounting to Rs. 1,75,00,000. The assessee filed its return of income on 29 September 2018, declaring total income of Rs. 1,94,67,200, including the entire surrendered amount under the head “Profits and Gains of Business or Profession”. The Assessing Officer, while completing the assessment under Section 143(3), rejected the assessee’s contention that the surrendered income represented income from its regular hotel business. The Assessing Officer observed that merely incorporating the surrendered amounts in the books of account after the survey and subsequently disclosing them in the return of income did not establish their business character. According to the Assessing Officer, the assessee had failed to s",
+          "link": "https://taxguru.in/income-tax/unrecorded-hotel-booking-receipts-taxable-business-income-not-section-115bbe-itat-indore.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "25 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Section 8 Company and RNPO Merger: Section 354A, Rule 189A and Form 112A",
+          "desc": "Summary: The article examines the legal, taxation and procedural requirements governing mergers of Section 8 companies and registered non-profit organisations (RNPOs) in India. Section 8(10) of the Companies Act, 2013 permits a Section 8 company to amalgamate only with another Section 8 company having similar objects. The article explains the NCLT merger procedure under Sections 230 to 232, restrictions on fast-track mergers and considerations applicable to trusts and societies. It discusses Section 354A of the Income-tax Act, 2025, introduced by the Finance Act, 2026, which provides relief from tax on accreted income under Section 352 where merging RNPOs have the same or similar objects and satisfy prescribed conditions. Rule 189A prescribes requirements concerning registration status, outstanding tax demands, transfer of assets and liabilities, restrictions on amendment of objects, related-party benefits, continuation of tax proceedings and audit obligations. The merged RNPO must electronically furnish Form No. 112A within the prescribed period, accompanied by relevant documents and undertakings. An illustration demonstrates the potential financial consequences of non-compliance with the accreted income taxation provisions. The article also highlights unresolved issues concerning retrospective appointed dates, mergers completed before notification of Rule 189A and outstanding tax demands. Additional regulatory considerations include FCRA registration, donation approvals, CSR registration, GST compliance, stamp duty, employee obligations and grant agreements. Non-profit organisations must independently establish eligibility under their governing legislation and applicable income-tax provisions before implementing a merger. Quick Answer: A Section 8 company may amalgamate only with another Section 8 company having similar objects. A merger between two RNPOs avoids tax on accreted income under Section 352 only if their objects are the same or similar and Rule 189A is",
+          "link": "https://taxguru.in/company-law/section-8-company-rnpo-merger-section-354a-rule-189a-form-112a.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -666,7 +686,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 4,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -676,7 +696,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 5,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -686,7 +706,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 6,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -696,7 +716,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 7,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -706,7 +726,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 8,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -716,7 +736,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 9,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -726,7 +746,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 10,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -736,7 +756,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 11,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -746,7 +766,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 12,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -756,7 +776,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 13,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -766,7 +786,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 14,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -776,7 +796,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 15,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -786,7 +806,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 16,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -796,7 +816,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 17,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -806,7 +826,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 18,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -816,7 +836,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 19,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -826,7 +846,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 20,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -836,7 +856,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 21,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -846,7 +866,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 22,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -856,7 +876,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 23,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -866,7 +886,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 24,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -876,7 +896,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 25,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -886,7 +906,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 26,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -896,7 +916,7 @@
           "isNew": false
         },
         {
-          "sr": 25,
+          "sr": 27,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -906,27 +926,27 @@
           "isNew": false
         },
         {
-          "sr": 26,
+          "sr": 28,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
           "title": "Income Tax | Duty Drawback and MEIS Incentives Constitute Operating Income: ITAT Chennai",
-          "desc": "Case Law Details TaxGuru Citation 2025 taxguru.in 14044 Case Name ZF Rane Automotive India Private Limited Vs DCIT (ITAT Chennai) Appeal Number Premium Access Date of Judgement/Order Premium Access Related Assessment Year 2020-21 Courts All ITAT, ITAT Chennai Subscribe to download. Already Upgraded? Log in. Advertisement (adsbygoogle = window.adsbygoogle || []).push({}); ZF Rane Automotive India Private Limited Vs DCIT (ITAT Chennai) Summary: The Income Tax Appellate Tribunal (ITAT), Chennai, examined an appeal filed by ZF Rane Automotive India Private Limited against the assessment order passed under Section 143(3) read with Sections 144C(13) and 144B of the Income Tax Act, 1961, for Assessment Year 2020-21. The assessee, a joint venture between Rane Holdings Limited, India, and TRW Automotive JV LLC, USA, was engaged in manufacturing automotive components, including hydraulic power steering gears, hydraulic pumps, airbags and safety seat belt systems. For benchmarking its international transactions with Associated Enterprises (AEs), the assessee adopted the Transactional Net Margin Method (TNMM), reporting an operating margin of 4.22% against the median margin of 3.98% of eleven comparable companies. Although the Transfer Pricing Officer (TPO) accepted TNMM, he modified the operating margins and comparable companies, determining the assessee’s margin at 1.52% against the median margin of 5.16% of nine comparable companies, resulting in a transfer pricing adjustment of ₹6.15 crore. The Dispute Resolution Panel (DRP) upheld the TPO’s action, prompting the assessee to approach the Tribunal. The first major issue concerned the exclusion of export incentives comprising duty drawback of ₹26.31 crore and Merchandise Exports from India Scheme (MEIS) income of ₹9.79 crore from operating revenue. The assessee contended that these incentives were intrinsically connected with its manufacturing and export activities and effectively reduced its operating costs. The Tribunal obs",
+          "desc": "The post Duty Drawback and MEIS Incentives Constitute Operating Income: ITAT Chennai appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/duty-drawback-meis-incentives-constitute-operating-income-itat-chennai.html",
           "isNew": false
         },
         {
-          "sr": 27,
+          "sr": 29,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
           "title": "Income Tax | CSR Donations to Eligible Institutions Qualify for Section 80G Deduction: ITAT Chennai",
-          "desc": "Case Law Details TaxGuru Citation 2025 taxguru.in 14043 Case Name Acqueon Technologies Pvt. Ltd. Vs DCIT (ITAT Chennai) Appeal Number Premium Access Date of Judgement/Order Premium Access Related Assessment Year 2020-21 & 2021-22 Courts All ITAT, ITAT Chennai Subscribe to download. Already Upgraded? Log in. Advertisement (adsbygoogle = window.adsbygoogle || []).push({}); Acqueon Technologies Pvt. Ltd. Vs DCIT (ITAT Chennai) Summary: The Income Tax Appellate Tribunal (ITAT), Chennai, adjudicated two appeals filed by Acqueon Technologies Pvt. Ltd. (formerly Serviont Global Solutions Limited) against the final assessment orders passed under Section 143(3) read with Section 144C(13) of the Income Tax Act, 1961, for Assessment Years 2020-21 and 2021-22. The disputes primarily concerned transfer pricing adjustments arising from outstanding trade receivables, corporate guarantees extended to associated enterprises (AEs), short-term advances granted to AEs and disallowance of deduction under Section 80G in respect of Corporate Social Responsibility (CSR) expenditure. For AY 2020-21, the assessee declared total income of ₹18,51,66,820, against which the Assessing Officer determined total income of ₹22,67,13,607. For AY 2021-22, the assessee declared total income of ₹28,95,98,090, whereas the Assessing Officer determined total income of ₹32,80,73,950 after incorporating transfer pricing adjustments. Regarding outstanding trade receivables, the Assessing Officer treated delayed realization of receivables from associated enterprises as a separate international transaction within the meaning of the Explanation to Section 92B of the Act and imputed notional interest. The assessee challenged the adjustment on various grounds, including acceptance of its primary international transactions at arm’s length under the Transactional Net Margin Method (TNMM), higher operating margins and its practice of not charging interest on outstanding receivables from non-associated enterprises. The",
+          "desc": "The post CSR Donations to Eligible Institutions Qualify for Section 80G Deduction: ITAT Chennai appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/csr-donations-eligible-institutions-qualify-section-80g-deduction-itat-chennai.html",
           "isNew": false
         },
         {
-          "sr": 28,
+          "sr": 30,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -936,7 +956,7 @@
           "isNew": false
         },
         {
-          "sr": 29,
+          "sr": 31,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -946,7 +966,7 @@
           "isNew": false
         },
         {
-          "sr": 30,
+          "sr": 32,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -956,7 +976,7 @@
           "isNew": false
         },
         {
-          "sr": 31,
+          "sr": 33,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -966,7 +986,7 @@
           "isNew": false
         },
         {
-          "sr": 32,
+          "sr": 34,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -976,7 +996,7 @@
           "isNew": false
         },
         {
-          "sr": 33,
+          "sr": 35,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -986,7 +1006,7 @@
           "isNew": false
         },
         {
-          "sr": 34,
+          "sr": 36,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -996,7 +1016,7 @@
           "isNew": false
         },
         {
-          "sr": 35,
+          "sr": 37,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1006,7 +1026,7 @@
           "isNew": false
         },
         {
-          "sr": 36,
+          "sr": 38,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1016,7 +1036,7 @@
           "isNew": false
         },
         {
-          "sr": 37,
+          "sr": 39,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1026,7 +1046,7 @@
           "isNew": false
         },
         {
-          "sr": 38,
+          "sr": 40,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1036,7 +1056,7 @@
           "isNew": false
         },
         {
-          "sr": 39,
+          "sr": 41,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1046,7 +1066,7 @@
           "isNew": false
         },
         {
-          "sr": 40,
+          "sr": 42,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1056,7 +1076,7 @@
           "isNew": false
         },
         {
-          "sr": 41,
+          "sr": 43,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1066,7 +1086,7 @@
           "isNew": false
         },
         {
-          "sr": 42,
+          "sr": 44,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1076,7 +1096,7 @@
           "isNew": false
         },
         {
-          "sr": 43,
+          "sr": 45,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1086,7 +1106,7 @@
           "isNew": false
         },
         {
-          "sr": 44,
+          "sr": 46,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1096,7 +1116,7 @@
           "isNew": false
         },
         {
-          "sr": 45,
+          "sr": 47,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1106,7 +1126,7 @@
           "isNew": false
         },
         {
-          "sr": 46,
+          "sr": 48,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1116,7 +1136,7 @@
           "isNew": false
         },
         {
-          "sr": 47,
+          "sr": 49,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1126,7 +1146,7 @@
           "isNew": false
         },
         {
-          "sr": 48,
+          "sr": 50,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1136,7 +1156,7 @@
           "isNew": false
         },
         {
-          "sr": 49,
+          "sr": 51,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1146,7 +1166,7 @@
           "isNew": false
         },
         {
-          "sr": 50,
+          "sr": 52,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1156,7 +1176,7 @@
           "isNew": false
         },
         {
-          "sr": 51,
+          "sr": 53,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1166,7 +1186,7 @@
           "isNew": false
         },
         {
-          "sr": 52,
+          "sr": 54,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1176,7 +1196,7 @@
           "isNew": false
         },
         {
-          "sr": 53,
+          "sr": 55,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1186,7 +1206,7 @@
           "isNew": false
         },
         {
-          "sr": 54,
+          "sr": 56,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1196,7 +1216,7 @@
           "isNew": false
         },
         {
-          "sr": 55,
+          "sr": 57,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1206,7 +1226,7 @@
           "isNew": false
         },
         {
-          "sr": 56,
+          "sr": 58,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1216,7 +1236,7 @@
           "isNew": false
         },
         {
-          "sr": 57,
+          "sr": 59,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1226,7 +1246,7 @@
           "isNew": false
         },
         {
-          "sr": 58,
+          "sr": 60,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1236,7 +1256,7 @@
           "isNew": false
         },
         {
-          "sr": 59,
+          "sr": 61,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1246,7 +1266,7 @@
           "isNew": false
         },
         {
-          "sr": 60,
+          "sr": 62,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1256,7 +1276,7 @@
           "isNew": false
         },
         {
-          "sr": 61,
+          "sr": 63,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1266,7 +1286,7 @@
           "isNew": false
         },
         {
-          "sr": 62,
+          "sr": 64,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1276,7 +1296,7 @@
           "isNew": false
         },
         {
-          "sr": 63,
+          "sr": 65,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1286,7 +1306,7 @@
           "isNew": false
         },
         {
-          "sr": 64,
+          "sr": 66,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1296,7 +1316,7 @@
           "isNew": false
         },
         {
-          "sr": 65,
+          "sr": 67,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1306,7 +1326,7 @@
           "isNew": false
         },
         {
-          "sr": 66,
+          "sr": 68,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1316,7 +1336,7 @@
           "isNew": false
         },
         {
-          "sr": 67,
+          "sr": 69,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1326,7 +1346,7 @@
           "isNew": false
         },
         {
-          "sr": 68,
+          "sr": 70,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1336,7 +1356,7 @@
           "isNew": false
         },
         {
-          "sr": 69,
+          "sr": 71,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1346,7 +1366,7 @@
           "isNew": false
         },
         {
-          "sr": 70,
+          "sr": 72,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1356,7 +1376,7 @@
           "isNew": false
         },
         {
-          "sr": 71,
+          "sr": 73,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1366,7 +1386,7 @@
           "isNew": false
         },
         {
-          "sr": 72,
+          "sr": 74,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1376,7 +1396,7 @@
           "isNew": false
         },
         {
-          "sr": 73,
+          "sr": 75,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1384,31 +1404,11 @@
           "desc": "The post Madras HC Grants 45 Days to File Pending Returns for GST Registration Revival appeared first on TaxGuru.",
           "link": "https://taxguru.in/goods-and-service-tax/madras-hc-grants-45-days-file-pending-returns-gst-registration-revival.html",
           "isNew": false
-        },
-        {
-          "sr": 74,
-          "date": "24 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Custom Duty | Madras HC Grants Fresh Hearing to Establish Fulfilment of EPCG Export Obligations",
-          "desc": "The post Madras HC Grants Fresh Hearing to Establish Fulfilment of EPCG Export Obligations appeared first on TaxGuru.",
-          "link": "https://taxguru.in/custom-duty/madras-hc-grants-fresh-hearing-establish-fulfilment-epcg-export-obligations.html",
-          "isNew": false
-        },
-        {
-          "sr": 75,
-          "date": "24 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Reassessment Notice Dated 01.06.2022 for AY 2015-16 Time-Barred: Rajasthan HC",
-          "desc": "The post Reassessment Notice Dated 01.06.2022 for AY 2015-16 Time-Barred: Rajasthan HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-notice-dated-01-06-2022-ay-2015-16-time-barred-rajasthan-hc.html",
-          "isNew": false
         }
       ],
-      "ts": 1798151673916,
+      "ts": 1798167109589,
       "ok": true,
-      "newCount": 0
+      "newCount": 2
     },
     "NEWSLETTER_0": {
       "rows": [
@@ -1444,7 +1444,7 @@
           "year": 2026,
           "cat": "News",
           "title": "ICICI Bank Gets Rs 17.16 Crore GST Demand From West Bengal AuthoritiesDec 23, 2026, 16:31 IST",
-          "desc": "CompaniesICICI Bank Gets Rs 17.16 Crore GST Demand From West Bengal AuthoritiesAuthored by: Vikas KumarUpdated: Dec 23, 2026, 16:31 ISTThe demand relates to the bank's services linked to minimum balance requirements in customer accounts.ICICI BankPhoto : iStockfollow usfollow usICICI Bank on Wednesday said it has received a GST demand order of ₹17.16 crore from the West Bengal tax authorities over services provided to customers maintaining specified minimum balances in their bank accounts.The demand relates to the bank's services linked to minimum balance requirements in customer accounts. The order has been issued by the state tax authorities, seeking payment of GST amounting to Rs 17.16 crore.The development comes amid increased scrutiny of banking services and their tax treatment under the Goods and Services Tax (GST) framework.In an exchange filing, the private-sector lender said it had received the order from the joint commissioner of revenue, West Bengal, on December 22 under Section 73 of the West Bengal Goods and Services Tax Act, 2017.The total demand comprises ₹9.31 crore in tax, ₹6.93 crore in interest, and ₹93.07 lakh in penalty.The order follows a show-cause notice issued by the authority, which the bank had disclosed to the stock exchanges on September 25, 2026.Was this Article useful? Yes No Share your FeedbackLatest News world‘I Will Destroy You’: Christmas-Week Drama as Trump Officials Clash at Mar-a-Lagoentertainment newsAvengers Doomsday India Box Office Collection Day 8: MCU Film Crosses Rs 430 Crore Despite 39 Per Cent DropworldRunway Scare In Minnesota: Delta Plane Carrying Around 200 Slides Off Tarmac in Snowy Minneapolis-St Paul Airport | WATCH VIDEOentertainment newsImran Khan Feels Like 'Wearing Somebody Else's Suit' If Doesn't Speak His Mind: Want People To Know... - EXCLworldCongo Floods: Death Toll Hits 115 in Nation's Capital KinshasaworldCrypto, Pakistan And Pentagon Access: Hegseth's Sister-In-Law Keli Whitlock Under ScrutinyworldChri",
+          "desc": "CompaniesICICI Bank Gets Rs 17.16 Crore GST Demand From West Bengal AuthoritiesAuthored by: Vikas KumarUpdated: Dec 23, 2026, 16:31 ISTThe demand relates to the bank's services linked to minimum balance requirements in customer accounts.ICICI BankPhoto : iStockfollow usfollow usICICI Bank on Wednesday said it has received a GST demand order of ₹17.16 crore from the West Bengal tax authorities over services provided to customers maintaining specified minimum balances in their bank accounts.The demand relates to the bank's services linked to minimum balance requirements in customer accounts. The order has been issued by the state tax authorities, seeking payment of GST amounting to Rs 17.16 crore.The development comes amid increased scrutiny of banking services and their tax treatment under the Goods and Services Tax (GST) framework.In an exchange filing, the private-sector lender said it had received the order from the joint commissioner of revenue, West Bengal, on December 22 under Section 73 of the West Bengal Goods and Services Tax Act, 2017.The total demand comprises ₹9.31 crore in tax, ₹6.93 crore in interest, and ₹93.07 lakh in penalty.The order follows a show-cause notice issued by the authority, which the bank had disclosed to the stock exchanges on September 25, 2026.Was this Article useful? Yes No Share your FeedbackLatest News worldFrom France To Poland, No Christmas Break For Hackers As Cyberattacks Rock European GovernmentsworldJudge Tosses Lawsuit Challenging Trump’s $67 Million Miami Presidential Library Land Dealworld'Russia Will Protect Me': Andrew Mahn, FBI-Wanted US Hacker, Reveals Why He Ran To MoscowworldFresh Protests Erupt Across Israel As Right Wing Activists Block Roads & Set FiresworldRussia Puts Britain's Ex-Defence Chief in Its Legal CrosshairsworldWATCH: NASA Sends Indian Origin Astronaut Anil Menon On Emergency ISS Repair MissionworldTwo Strikes, Days Apart: At Least 5 Killed In Drone Strike On Iran-Backed Kataib Hezbollah VehiclesworldT",
           "link": "https://www.timesnownews.com/business-economy/companies/icici-bank-gets-rs-17-16-crore-gst-demand-from-west-bengal-authorities-article-156716596",
           "isNew": false
         },
@@ -1454,31 +1454,19 @@
           "year": 2026,
           "cat": "News",
           "title": "RBI Shifts Power From Bank CEOs, Seeks Greater Role For BoardsDec 23, 2026, 11:21 IST",
-          "desc": "EconomyRBI Shifts Power From Bank CEOs, Seeks Greater Role For BoardsAuthored by: Vikas KumarUpdated: Dec 23, 2026, 11:21 ISTRBI has come up with the rules, effective April 1, 2027, that require the three executives to meet the board or its committees every quarter without senior management present.Reserve Bank of India (RBI). follow usfollow usThe Reserve Bank of India (RBI) has given boards functional oversight of the executives like chief risk officers (CROs), chief compliance officers (CCOs) and heads of internal audit strengthening their independence while leaving their administrative reporting with the MD&CEO or whole-time directors.RBI has come up with the rules, effective April 1, 2027, that require the three executives to meet the board or its committees every quarter without senior management present. The board or relevant committee will conduct their performance reviews and must approve premature transfers or removals. Notably, all three must have a minimum three-year tenure, rank within two levels below the MD&CEO and receive remuneration unrelated to business or financial performance. Banks cannot outsource their core control functions, though they can engage external experts for specialised tasks under internal oversight.Was this Article useful? Yes No Share your FeedbackLatest News worldFresh Protests Erupt Across Israel As Right Wing Activists Block Roads & Set FiresworldRussia Puts Britain's Ex-Defence Chief in Its Legal CrosshairsworldWATCH: NASA Sends Indian Origin Astronaut Anil Menon On Emergency ISS Repair MissionworldTwo Strikes, Days Apart: At Least 5 Killed In Drone Strike On Iran-Backed Kataib Hezbollah VehiclesworldTrump Signals Possible Cuba Military Action, Says Decision Coming In Weeksworld‘I Will Destroy You’: Christmas-Week Drama as Trump Officials Clash at Mar-a-Lagoentertainment newsAvengers Doomsday India Box Office Collection Day 8: MCU Film Crosses Rs 430 Crore Despite 39 Per Cent DropworldRunway Scare In Minnesota: Delta Plane C",
+          "desc": "EconomyRBI Shifts Power From Bank CEOs, Seeks Greater Role For BoardsAuthored by: Vikas KumarUpdated: Dec 23, 2026, 11:21 ISTRBI has come up with the rules, effective April 1, 2027, that require the three executives to meet the board or its committees every quarter without senior management present.Reserve Bank of India (RBI). follow usfollow usThe Reserve Bank of India (RBI) has given boards functional oversight of the executives like chief risk officers (CROs), chief compliance officers (CCOs) and heads of internal audit strengthening their independence while leaving their administrative reporting with the MD&CEO or whole-time directors.RBI has come up with the rules, effective April 1, 2027, that require the three executives to meet the board or its committees every quarter without senior management present. The board or relevant committee will conduct their performance reviews and must approve premature transfers or removals. Notably, all three must have a minimum three-year tenure, rank within two levels below the MD&CEO and receive remuneration unrelated to business or financial performance. Banks cannot outsource their core control functions, though they can engage external experts for specialised tasks under internal oversight.Was this Article useful? Yes No Share your FeedbackLatest News world'Dot Heads', 'Cheap': American Express CEO Sued Over 'Racist Remarks' Against Indians, JewsworldPope Leo Warns Of ‘Complicated’ World, Calls For Unity And Compassion At ChristmashealthDoes Winter Smog Aggravate Arthritis?astrologyTarot Reading For December 25, 2026: Salary Hikes, New Opportunities And Financial Decisions Await These SignsworldAfter H-1B, Trump Takes Aim At Jobs Shifted Overseas: Why India May Feel The HeatworldOpenAI Reveals Images of AI Agents Hold Virtual Wedding, Exchange Vows And Train ‘Daughter’ Model In ExperimentworldIsrael's New PM Reaches Out To Top Democrats To Repair Ties Strained Under Netanyahuworld'Call It Ownership': Trump Claims US Has ",
           "link": "https://www.timesnownews.com/business-economy/economy/rbi-reshapes-bank-governance-more-decision-making-powers-for-boards-article-156714566",
           "isNew": false
         }
       ],
-      "ts": 1798151701993,
+      "ts": 1798167138512,
       "ok": true,
       "newCount": 0
     },
     "NEWSLETTER_2": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "19 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "SBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee hawkishness barely changed. SBI forecasts 7.7 per cent real and 12 per cent nominal GDP growth for FY27. The 10-year yield is projected at 6.",
-          "desc": "Business NewsNewsEconomyFinanceRBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI ResearchRBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI ResearchANILast Updated: Dec 19, 2026, 12:56:58 PM ISTFollow usShareFont SizeAbcSmallAbcMediumAbcLargeSavePrintSynopsisSBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee hawkishness barely changed. SBI forecasts 7.7 per cent real and 12 per cent nominal GDP growth for FY27. The 10-year yield is projected at 6.Listen to this article in summarized format ListenANIRBI is expected to hold interest rates steady until the Union Budget 2027-28 as it assesses the impact of earlier rate hikesNew Delhi: The Reserve Bank of India (RBI) is unlikely to undertake any further rate action until the Union Budget 2027-28, with a shift in monetary policy stance from calibrated tightening to neutral expected first, as per a report by SBI Research.According to SBI, the central bank is likely to assess the cumulative impact of the 75-basis-point (bps) rate hikes on the economy before taking further policy action.Also Read: India's forex reserves rise by $3.45 billion to $702.04 billion\"We don't see a probability of any rate action from the Central Bank till Union Budget 2027-28, and it should rather watch the paint dry as its jumbo rate hike peters out through economic channels,\" it said, adding, \"We expect RBI to change its stance from calibrated tightening to Neutral first.\"It further noted that despite the size of the repo rate hike doubling from 25 bps in October to 50 bps in December, the hawkishness of the MPC remained largely unchanged, with its Macro Tone Index rising marginally from 0.381 to 0.383.Also Read: India aims to raise Rs 1.5 lakh crore t",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-          "isNew": false
-        }
-      ],
-      "ts": 1798151703920,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798167140384,
+      "ok": true
     },
     "NEWSLETTER_3": {
       "rows": [
@@ -1490,7 +1478,7 @@
           "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> Sensex( %) Nifty( %) Nifty Midcap( %) Nifty Smallcap( %) Nifty Bank( %) Nifty IT( %) #DiscText.discTexttoggle { transform: translate(0%, 0); opacity: 1; } @media (max-width:767px) { #DiscText.discTexttoggle { transform: translate(1%, 0); } .trendSlideBox .slide-arrow { display: none; } } @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index",
           "link": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
           "sr": 2,
@@ -1603,9 +1591,9 @@
           "isNew": false
         }
       ],
-      "ts": 1798151705657,
+      "ts": 1798167143697,
       "ok": true,
-      "newCount": 1
+      "newCount": 0
     },
     "NEWSLETTER_4": {
       "rows": [],
@@ -1621,7 +1609,7 @@
           "year": null,
           "cat": "News",
           "title": "Bank of India temporarily suspends digital banking services amid suspected cyber breach",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/bank-of-india-temporarily-suspends-digital-banking-services-amid-suspected-cyber-breach-14111142.html",
           "isNew": false
         },
@@ -1631,7 +1619,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI says falling money velocity explains why rising money supply is not fuelling inflation",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-says-falling-money-velocity-explains-why-rising-money-supply-is-not-fuelling-inflation-14111102.html",
           "isNew": false
         },
@@ -1641,7 +1629,7 @@
           "year": null,
           "cat": "News",
           "title": "Money supply’s link with inflation weakens sharply after 2016: RBI study",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/money-supply-s-link-with-inflation-weakens-sharply-after-2016-rbi-study-14111101.html",
           "isNew": false
         },
@@ -1651,7 +1639,7 @@
           "year": null,
           "cat": "News",
           "title": "AI boom props up global growth but raises debt, funding and market risks, warns RBI",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/ai-boom-props-up-global-growth-but-raises-debt-funding-and-market-risks-warns-rbi-14111105.html",
           "isNew": false
         },
@@ -1661,7 +1649,7 @@
           "year": null,
           "cat": "News",
           "title": "Banking liquidity turns deficit in December as credit growth tops 20%, deposits lag: RBI",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/banking-liquidity-turns-deficit-in-december-as-credit-growth-tops-20-deposits-lag-rbi-14111100.html",
           "isNew": false
         },
@@ -1671,7 +1659,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI consolidates payment system rules, bars outsourcing of critical functions",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-consolidates-payment-system-rules-bars-outsourcing-of-critical-functions-14111093.html",
           "isNew": false
         },
@@ -1681,7 +1669,7 @@
           "year": null,
           "cat": "News",
           "title": "NBFC credit growth picks up in October, but retail lending loses some momentum: RBI",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/nbfc-credit-growth-picks-up-in-october-but-retail-lending-loses-some-momentum-rbi-14111094.html",
           "isNew": false
         },
@@ -1691,7 +1679,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI sells net $23.8 billion in dollars in October; forward short position declines to $231 billion",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-sells-net-23-8-billion-in-dollars-in-october-forward-short-position-declines-to-231-billion-14111077.html",
           "isNew": false
         },
@@ -1701,7 +1689,7 @@
           "year": null,
           "cat": "News",
           "title": "Centre's fiscal deficit widens in H1 FY27 as subsidy spending rises; states fare better: RBI",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/economy/centre-s-fiscal-deficit-widens-in-h1-fy27-as-subsidy-spending-rises-states-fare-better-rbi-14111079.html",
           "isNew": false
         },
@@ -1711,7 +1699,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-bars-exclusivity-in-cross-border-remittances-allows-upi-cards-to-be-linked-to-fastags-14111072.html",
           "isNew": false
         },
@@ -1721,7 +1709,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI consolidates digital payment customer protection rules, sets timelines for failed transactions",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-consolidates-digital-payment-customer-protection-rules-sets-timelines-for-failed-transactions-14111074.html",
           "isNew": false
         },
@@ -1731,7 +1719,7 @@
           "year": null,
           "cat": "News",
           "title": "Banking system liquidity's roller-coaster year: From RBI's OMO injections to Rs 11 lakh crore surplus and back to deficit",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/banking-system-liquidity-s-roller-coaster-year-from-rbi-s-omo-injections-to-rs-11-lakh-crore-surplus-and-back-to-deficit-14110654.html",
           "isNew": false
         },
@@ -1741,7 +1729,7 @@
           "year": null,
           "cat": "News",
           "title": "RBI rejects 182-day, 364-day T-bill bids as investors seek higher yields amid liquidity crunch",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/rbi-rejects-182-day-364-day-t-bill-bids-as-investors-seek-higher-yields-amid-liquidity-crunch-14110386.html",
           "isNew": false
         },
@@ -1751,7 +1739,7 @@
           "year": null,
           "cat": "News",
           "title": "ICICI Bank faces Rs 17.16 crore GST demand over services linked to minimum account balances",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/icici-bank-faces-rs-17-16-crore-gst-demand-over-services-linked-to-minimum-account-balances-14110262.html",
           "isNew": false
         },
@@ -1761,12 +1749,12 @@
           "year": null,
           "cat": "News",
           "title": "Bank holidays 2027 in India: Check complete RBI holiday calendar, dates and city-wise branch closures",
-          "desc": "",
+          "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/bank-holidays-2027-check-complete-rbi-holiday-calendar-dates-and-city-wise-branch-closures-14109870.html",
           "isNew": false
         }
       ],
-      "ts": 1798151745938,
+      "ts": 1798167171440,
       "ok": true,
       "newCount": 0
     },
@@ -1827,13 +1815,23 @@
           "date": "—",
           "year": null,
           "cat": "News",
+          "title": "How AI will reshape banking in 2027 as competition shifts from products to intelligence",
+          "desc": "Articles4 min ReadHow AI will reshape banking in 2027 as competition shifts from products to intelligenceThe shift towards intelligent finance will see AI assistants increasingly mediate customer relationships, while AI-native competitors challenge traditional banking operating models, according to Forrester.EETBFSI ResearchETBFSIPublished On Dec 25, 2026 at 06:23 AM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkCommentForrester expects 40 per cent of banks to launch AI assistants in 2027, but most will fall short of orchestrating customers' financial lives.One-third of banks will announce AI transformation programmes, but only 5 per cent are expected to succeed.AI banking technology M&A is forecast to rise 50 per cent as companies seek proprietary data, governance capabilities and AI orchestration platforms.Competition will shift from products and customer interfaces to intelligence, with banks needing to redesign operating models around AI to remain competitive.Artificial intelligence (AI) assistants, AI-native operating models and technology acquisitions will reshape banking and investing in 2027, with competition shifting away from products and channels towards intelligence, according to Forrester's 2027 predictions. The research firm expects 40 per cent of banks to launch AI assistants, one-third to announce AI transformation programmes, but only 5 per cent to succeed. It also forecasts a 50 per cent increase in AI banking technology mergers and acquisitions (M&A).The shift towards what Forrester describes as intelligent finance will see AI assistants increasingly mediate customer relationships, while AI-native competitors challenge traditional banking operating models. Technology providers will also compete to become the orchestration layer connecting customer intent, financial data, decision-making and transaction execution.The winners will be orga",
+          "link": "https://bfsi.economictimes.indiatimes.com/articles/how-ai-will-reshape-banking-in-2027-as-competition-shifts-from-products-to-intelligence/137030453?utm_source=latest_news&utm_medium=homepage",
+          "isNew": false
+        },
+        {
+          "sr": 7,
+          "date": "—",
+          "year": null,
+          "cat": "News",
           "title": "BFSI stocks in a week: MDR rollout delay weighs on Paytm, MobiKwik; PSU banks decline up to 5.7%",
           "desc": "Articles6 min ReadBFSI stocks in a week: MDR rollout delay weighs on Paytm, MobiKwik; PSU banks decline up to 5.7%Paytm and MobiKwik fell over 4% each as the government deferred the rollout of the proposed UPI merchant-charge framework, while PSU banks emerged as the worst-performing BFSI segment, with the Nifty PSU Bank index declining 3.63% amid uncertainty over the proposed FDI changes. The holiday-shortened trading week ran from December 21 to 24.EETBFSI StaffETBFSIPublished On Dec 24, 2026 at 09:19 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkComment- Hashmeet KaurBFSI stocks ended lower in a holiday-shortened trading week that began on Monday, December 21, and concluded on Thursday, December 24, with markets remaining closed on Friday, December 25, on account of Christmas. The Nifty PSU Bank index fell 3.63%, while the Bank Nifty declined 1.46%. Yes Bank and small finance banks were among the few gainers, even as Paytm and MobiKwik fell over 4%.The government's clarification in Parliament that the proposed merchant discount rate (MDR) framework for Unified Payments Interface (UPI) transactions had been deferred, without announcing a fresh rollout date, came as another development for the payments sector. Paytm and MobiKwik declined 4.11% and 5.34%, respectively, during the week.The Sensex declined 1.76% during the four-session week to close at 82,179.20 on December 24, while the Nifty 50 fell 1.74% to 25,280.40. The Bank Nifty ended 1.46% lower at 62,977.10.The Nifty PSU Bank index was the worst-performing banking index, declining 3.63% to 9,227.85. In comparison, the Nifty Private Bank index fell 1.08% to 31,260.45, while the Nifty Financial Services index declined 1.51% to 28,273.35.Fintech: MobiKwik fell 5.34% and Paytm declined 4.11%.PSU banks: Bank of India fell 5.69%, Union Bank 4.87% and PNB 4.18%.Private banks: Yes Bank was the top gaine",
           "link": "https://bfsi.economictimes.indiatimes.com/articles/bfsi-stocks-in-a-week-mdr-rollout-delay-weighs-on-paytm-mobikwik-psu-banks-decline-up-to-5-7/137020923?utm_source=latest_news&utm_medium=homepage",
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1843,7 +1841,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1853,7 +1851,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1863,7 +1861,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1873,7 +1871,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1883,7 +1881,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1893,7 +1891,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1903,7 +1901,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "—",
           "year": null,
           "cat": "News",
@@ -1911,19 +1909,9 @@
           "desc": "Articles2 min ReadDirect Benefit Transfers: India Post Payments Bank surpasses Rs 2 lakh crore milestoneIndia Post Payments Bank (IPPB) has achieved a significant milestone by facilitating Direct Benefit Transfers (DBT) exceeding Rs 2 lakh crore to beneficiaries across the country over last few years, an official statement said on Thursday.IANSPublished On Dec 24, 2026 at 05:09 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkCommentNew Delhi, India Post Payments Bank (IPPB) has achieved a significant milestone by facilitating Direct Benefit Transfers (DBT) exceeding Rs 2 lakh crore to beneficiaries across the country over last few years, an official statement said on Thursday.The achievement reinforces IPPB's growing role as one of India's leading last-mile banking and financial service delivery institutions, ensuring that government welfare benefits reach citizens conveniently, securely and directly, the Ministry of Communications said in a statement.The achievement of Rs 2 lakh crore in DBT transfers by IPPB is also a reflection of the trust reposed by millions of beneficiaries in IPPB and the extensive efforts of its frontline workforce, it added.\"Crossing the milestone of Rs 2 lakh crore in Direct Benefit Transfers is a matter of immense pride for IPPB and a testament to the trust that millions of Indians place in us. This achievement goes beyond the value of financial transactions; it represents our commitment to ensuring that the benefits of government welfare programmes reach every eligible citizen in a timely, transparent and convenient manner,\" R. Viswesvaran, IPPB Managing Director and Chief Executive Officer, said.For beneficiaries in rural and remote areas, particularly those with limited access to conventional banking infrastructure, IPPB's doorstep banking model has made the receipt and utilisation of government benefits simpler and more co",
           "link": "https://bfsi.economictimes.indiatimes.com/articles/direct-benefit-transfers-india-post-payments-bank-surpasses-rs-2-lakh-crore-milestone/137014036?utm_source=latest_news&utm_medium=homepage",
           "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "—",
-          "year": null,
-          "cat": "News",
-          "title": "India's EXIM Bank mulls $1 billion debt sale in January, bankers say",
-          "desc": "Articles1 min ReadIndia's EXIM Bank mulls $1 billion debt sale in January, bankers sayThe Export-Import Bank of India (EXIM Bank) is likely to tap the dollar bond market to raise up to $1 billion at the start of 2027,ReutersPublished On Dec 24, 2026 at 05:01 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkCommentBy Khushi Malhotra and Dharamraj DhutiaMUMBAI, - The Export-Import Bank of India (EXIM Bank) is likely to tap the dollar bond market to raise up to $1 billion at the start of 2027, marking its third consecutive year of overseas bond issuance in the first month, two merchant bankers said on Thursday.The export finance institution is expected to sell 10-year bonds, the bankers said, adding that the deal could be launched at a benchmark size of $500 million, with an additional greenshoe option of the same amount.The bankers requested anonymity because they were not authorised to speak to the media. EXIM Bank did not immediately respond to Reuters' email seeking comment.EXIM Bank raised $300 million through the sale of 3-year dollar bonds in July. It also raised about $175 million through shorter-dated dollar debt in August.Indian companies have raised $22.6 billion through dollar bonds so far in 2026, led by lenders that benefited from the Reserve Bank of India's discounted swap facility, according to data aggregator Cbonds.If completed, the proposed issuance would mark the fourth time in five years that EXIM Bank has raised dollar funds through longer-dated debt at the beginning of the year.The lender raised $500 million each through 10-year and 30-year dollar bonds in January 2026, at coupons of 5.00% and 5.75%, respectively.(Reporting by Khushi Malhotra and Dharamraj Dhutia; Editing by Shreya Biswas)Exim Bank secured $750M-$1B through 10-year bonds, benefiting from tighter pricing at 5.63% amid robust global investor demand, setting a benchmark f",
-          "link": "https://bfsi.economictimes.indiatimes.com/articles/indias-exim-bank-mulls-1-billion-debt-sale-in-january-bankers-say/137013692?utm_source=latest_news&utm_medium=homepage",
-          "isNew": false
         }
       ],
-      "ts": 1798151751914,
+      "ts": 1798167177489,
       "ok": true,
       "newCount": 0
     },
@@ -4930,7 +4918,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151789443,
+      "ts": 1798167213677,
       "ok": true,
       "newCount": 0
     },
@@ -5778,7 +5766,7 @@
         },
         {
           "sr": 85,
-          "date": "30 Nov 2021",
+          "date": "29 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Infrastructure Investment Trusts (InvITs)",
@@ -5788,7 +5776,7 @@
         },
         {
           "sr": 86,
-          "date": "30 Nov 2021",
+          "date": "29 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Real Estate Investment Trusts (REITs)",
@@ -6188,8 +6176,8 @@
         },
         {
           "sr": 126,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -6198,8 +6186,8 @@
         },
         {
           "sr": 127,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -6208,38 +6196,38 @@
         },
         {
           "sr": 128,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "17 Mar 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -6248,36 +6236,36 @@
         },
         {
           "sr": 132,
-          "date": "12 Feb 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "01 Jan 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "19 Dec 2008",
-          "year": 2008,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         }
       ],
-      "ts": 1798151809413,
+      "ts": 1798167233217,
       "ok": true,
       "newCount": 0
     },
@@ -6403,7 +6391,7 @@
           "year": 2026,
           "cat": "Informal Guidance",
           "title": "Request for Informal Guidance by way of a 'No action' letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 received from Saint Gobain Sekurit Automotive Private Limited in relation to the provisions of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
-          "desc": "oe S=3 —— ==] Securitiesand Exchange Boardof India Nodal Co-ordinationCell InformalGuidance Issue No.1/13081/2026 June 4, 2026 ShriK.Visweswaran Saint-GobainSekurit AutomotivePrivateLimited 18/3, Sigapi Achi Building, 6th Floor, Rukmini Lakshmipathy Road, Ethiraj Salai,Chennai, EgmoreNungambakkam, Tamil Nadu,India, 600008 Sir / Madam, Subject: Request forInformal Guidancebywayofa‘Noaction’ letterunder the Securities andExchangeBoardof India(Informal Guidance) Scheme,2025with respect toprovisions oftheSecurities andExchangeBoardof India(Substantial Acquisition of SharesandTakeovers) Regulations.2011. Ref: YourletterdatedMarch 30, 2026andemaildatedMay21,2026 1. Thisiswithreferenceto your letterdatedMarch 30, 2026andfurther information submittedvide your email dated May 21,2026, seekingguidanceby way of ‘NoAction Letter’undertheSecurities and Exchange Boardof India (Informal Guidance) Scheme, 2025on the applicability of Regulation 10(1)(d)(iii) ofthe Securitiesand Exchange Boardof India (Substantial Acquisition ofSharesand Takeover) Regulations, 2011 (“Takeover Regulations, 2011”) with respect tothetransferand vesting of shares held by Saint-GobainIndia PrivateLimited comprising of 26.74% (being 2,43,59,490 equity shares) ofSaint Gobain SekuritIndiaLimitedtoSaintGobainSekurit Automotive PrivateLimited pursuant tothe proposed schemeof Demerger. 2.Intheletter under reference, you have,inter-alia, represented asunder- a.Saint-Gobain Sekurit IndiaLimited (\"SGSIL/Target Company\") isa listed entity catering to thethree-wheelerandcommercial vehicle segments. b.The promoter shareholding of SGSILisasfollows: Nameof shareholder | Noof Equity shares | % Saint-GobainIndia | 2,43,59,490 | 26.74 , \" \" , - , - 400051 SEBI Bhavan, “G” Block, BandraKurla Complex, Mumbai - 400051 www.sebi.gov.in | 022 - 26449000 / 4045 9000 S=3 ==] : A Securitiesand Exchange BoardofIndia Continuation: PrivateLimited | [ | Saint-Gobain 4,39,69,785 48.26 SekuritFrance Total 6,83,29,275 | 75.00 ¢.Saint-Gob",
+          "desc": "Request for Informal Guidance by way of a 'No action' letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 received from Saint Gobain Sekurit Automotive Private Limited in relation to the provisions of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 Jun 04, 2026| Informal Guidance 04-06-2026Informal Guidance Letter by SEBI30-03-2026Applicant’s Letter",
           "link": "https://www.sebi.gov.in/enforcement/informal-guidance/jun-2026/request-for-informal-guidance-by-way-of-a-no-action-letter-under-the-securities-and-exchange-board-of-india-informal-guidance-scheme-2025-received-from-saint-gobain-sekurit-automotive-private-lim-_104291.html",
           "summary": "SEBI issued an informal guidance letter on June 4, 2026, in response to Saint-Gobain Sekurit Automotive Private Limited’s request for a “no action” view under the SEBI (Informal Guidance) Scheme, 2025 regarding the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. The specific question was whether Regulation 10(1)(d)(iii) of the Takeover Regulations would apply to the transfer and vesting of shares currently held by Saint-Gobain India Private Limited—26.74% of the equity of Saint-Gobain Sekurit India Limited, consisting of 2,43,59,490 shares—into Saint Gobain Sekurit Automotive Private Limited under a proposed demerger scheme.\n\nSEBI summarized the facts represented by the applicant, including that Saint-Gobain Sekurit India Limited is a listed company serving the three-wheeler and commercial vehicle segments. The promoter shareholding structure disclosed to SEBI showed Saint-Gobain India Private Limited holding 2,43,59,490 equity shares (26.74%) and Saint-Gobain Sekurit France holding 4,39,69,785 equity shares (48.26%), for a total promoter holding of 6,83,29,275 shares, equal to 75.00% of the target company.\n\nThe document is primarily an informal guidance request and does not itself announce a new regulation or compliance deadline; rather, it records the specific transaction structure and the regulatory provision being tested for applicability. The compliance issue for the group is whether the proposed demerger-related transfer/vesting of the 26.74% promoter stake in the listed target company would be eligible for exemption under Regulation 10(1)(d)(iii) of the Takeover Regulations, 2011, which would determine whether an open offer or other takeover-related obligations are triggered. Any compliance review should focus on the exact demerger mechanics, the entities involved in the transfer, and whether the transaction fits squarely within the cited exemption conditions.",
           "summarySource": "desc",
@@ -6559,7 +6547,7 @@
           "year": 2025,
           "cat": "Informal Guidance",
           "title": "Request for informal guidance by way of an interpretative letter on applicability of Chapter IV and Chapter VA of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 under the provisions of SEBI (Informal Guidance) Scheme, 2003 by Tata Realty and Infrastructure Limited",
-          "desc": "Page 1 of 5 GENERAL MANAGER DEPARTMENT OF DEBT AND HYBRID SECURITIES POLICY AND DEVELOPMENT – 1 SEBI/HO/DDHS/DDHS-RACPOD1/P/OW/2025/0000025190/1 September 23, 2025 To, Ms. Rashmi Jain, Company Secretary and Compliance Officer, Tata Realty and Infrastructure Limited, E Block, Valtas Premises, TB Kadam Marg, Chichpokli, Mumbai-400 033 Ma’am, Subject: Request for informal guidance by way of an interpretative letter on applicability of Chapter IV and Chapter VA of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 under the provisions of SEBI (Informal Guidance) Scheme, 2003 by Tata Realty and Infrastructure Limited 1. This has reference to your letter dated June 09, 2025, seeking an interpretative letter under the SEBI (Informal Guidance) Scheme, 2003. 2. Vide the said letter it has been inter-alia stated that Tata Realty and Infrastructure Limited is a public limited company incorporated under the provisions of the Companies Act, 2013 and is a wholly owned subsidiary of Tata Sons Private Limited, having only Non-Convertible debentures (‘NCDs’) listed on BSE; with no other listed specified securities. Further, based on your audited financial statements, the value of outstanding listed NCDs as on March 31, 2025 is Rs.535 crores. Page 2 of 5 3. In view of the above, you have sought an interpretive letter under the SEBI (Informal Guidance) Scheme, 2003 from SEBI on the following: 3.1. Query 1: As on March 31, 2025, the outstanding value of the listed NCDs of the Company were Rs.535 Crores. Hence, would the company be classified as a HVDLE w.e.f April 01, 2025? 3.2. Query 2: As on March 31, 2025, the outstanding value of the listed NCDs of the company were Rs.535 crores. Hence, would the company be under statutory obligations to comply with Regulation 3(3) of SEBI Listing Regulations which mandates the company to comply with the provision of Chapter IV of the SEBI Listing Regulations or considering that regulation 15(1A) restricts its applicabilit",
+          "desc": "Request for informal guidance by way of an interpretative letter on applicability of Chapter IV and Chapter VA of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 under the provisions of SEBI (Informal Guidance) Scheme, 2003 by Tata Realty and Infrastructure Limited Sep 23, 2025| Informal Guidance 23-09-2025Informal Guidance Letter by SEBI09-06-2025Applicant’s Letter",
           "link": "https://www.sebi.gov.in/enforcement/informal-guidance/sep-2025/request-for-informal-guidance-by-way-of-an-interpretative-letter-on-applicability-of-chapter-iv-and-chapter-va-of-the-sebi-listing-obligations-and-disclosure-requirements-regulations-2015-under-the-_98560.html",
           "summary": "SEBI’s letter responds to Tata Realty and Infrastructure Limited’s request for informal guidance under the SEBI (Informal Guidance) Scheme, 2003 on whether Chapter IV and Chapter VA of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 apply to it. Tata Realty stated that it is a public company and wholly owned subsidiary of Tata Sons Private Limited, that it has only listed non-convertible debentures (NCDs) on BSE and no other listed specified securities, and that the outstanding value of those listed NCDs was Rs. 535 crore as of March 31, 2025. Based on that fact pattern, the company asked whether it would be classified as a “high value debt listed entity” (HVDLE) from April 1, 2025, and whether it would then have to comply with Regulation 3(3), which makes Chapter IV applicable, or whether Regulation 15(1A) limits that applicability.\n\nFor compliance purposes, the key issue is the threshold/value test: the company’s outstanding listed debt of Rs. 535 crore as of March 31, 2025 is above the HVDLE threshold, so the question is whether the Chapter IV obligations attach starting April 1, 2025. The submission specifically frames the compliance concern around the interaction between Regulation 3(3) and Regulation 15(1A), i.e., whether being an HVDLE triggers the full governance/disclosure requirements in Chapter IV despite the general restriction on applicability in Regulation 15(1A). The document excerpt provided does not include SEBI’s final substantive answer, but it clearly establishes the operative facts, the relevant date (March 31, 2025 for the outstanding amount and April 1, 2025 as the potential effective date), and the exact compliance question: whether a listed-debt-only issuer with Rs. 535 crore outstanding NCDs must start complying with Chapter IV and Chapter VA of the SEBI LODR framework.",
           "summarySource": "desc",
@@ -6578,7 +6566,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151812468,
+      "ts": 1798167235714,
       "ok": true,
       "newCount": 0
     },
@@ -9585,7 +9573,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151849029,
+      "ts": 1798167271456,
       "ok": true,
       "newCount": 0
     },
@@ -9655,7 +9643,7 @@
           "year": null,
           "cat": "FAQ",
           "title": "SEBI-NISM Research Conference- Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future- February 10-12,2027.",
-          "desc": "",
+          "desc": "The Seventh Annual International Research Conference on Securities Markets (7 th IRCSM) 2026-27 on “Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future” Registration & Accommodation Guidelines: 1. Read all the guidelines carefully. 2. Please keep the following points in your mind before going for the registration & accommodation: a. You have to fill separate form for Registration & Accommodation Charges and pay the respective fees as shown. First fill the registration form. b. There are three links to fees under Registration Tab. Please select the form of “Indian Participants” or “International Participants” carefully. c. Kindly fill up name with the right spelling. The same will be used for the participation certificate and change of name will not be entertained. Please fill up the accommodation form if you want accommodation. d. Calculate the number of nights stay planned. While filling up the accommodation form, you should click “plus (+)” sign to select & pay for number of days of stay accordingly. NISM will be using the Check-in date & Check-out date to cross-check the payments and accordingly provide stay facility at the campus. e. Stay is allowed at the campus from 10 th February 2027 to 13 th February 2027. (Maximum 3 Nights) f. There are two subcategories of payment under Accommodation Form. If you want a single room, select single occupancy as your choice. If you want to come with your spouse/parent, then after paying the registration fees for them, select double occupancy as per your choice. Female participants are not allowed to share the room with male participants for the double occupancy if the male participant is not spouse/parent or close relative. g. Selected Paper Presenters need to pay Registration Charges. Accommodation is complimentary for paper presenters. Please wait till the announcement of the result for your research paper. h. NISM reserves the right to cancel, postpone, modify or make any other changes re",
           "link": "https://www.nism.ac.in/?post_type=conference&p=51996",
           "summary": "This notice sets out registration and accommodation procedures for the Seventh Annual International Research Conference on Securities Markets (7th IRCSM) 2026–27, titled “Technology, Trust, and Transition: Securities Markets Reimagined for a Digital Future,” to be held February 10–12, 2027. Participants must complete separate forms and make separate payments for registration and accommodation; the registration form must be filled out first, and applicants must choose the correct fee link under the Registration tab for either “Indian Participants” or “International Participants.” The notice emphasizes that the participant’s name must be entered with correct spelling because the same name will appear on the participation certificate and later changes will not be accepted.\n\nFor accommodation, participants must calculate the number of nights they intend to stay and use the “plus (+)” function in the accommodation form to select and pay for the appropriate number of days. NISM will verify the check-in and check-out dates against the payment made and will provide campus stay accordingly. Campus accommodation is available only from February 10, 2027 through February 13, 2027, with a maximum stay of 3 nights. The accommodation form offers two payment subcategories: single occupancy for a single room, or double occupancy if the participant is staying with a spouse/parent; in the double-occupancy case, the accompanying spouse/parent must also have their registration fees paid. The notice specifically prohibits female participants from sharing a room with a male participant unless that person is a spouse, parent, or close relative.\n\nThe document also states that selected paper presenters are required to pay registration charges, but their accommodation will be complimentary. Presenters are instructed to wait until the research paper results are announced before making accommodation-related decisions. Finally, NISM reserves the right to cancel, postpone, modify, or otherwise change the conference arrangements, indicating that attendees should monitor for updates and be prepared for administrative changes.",
           "summarySource": "desc",
@@ -9667,7 +9655,7 @@
           "year": null,
           "cat": "FAQ",
           "title": "How Jagrook are you?",
-          "desc": "Frequently asked questions (FAQs) The frequently asked questions (FAQs) for the SEBI Investor Awareness Test (Level 1) typically cover various aspects of the exam, including eligibility criteria, registration process, exam pattern, syllabus, passing marks, and other relevant details. Here's a list of FAQs for the SEBI Investor Awareness Test: 1.What is the SEBI Investor Awareness Test (Level 1) ? Securities and Exchange Board of India (SEBI) in association with National Institute of Securities Markets (NISM) has introduced this examination with an aim of fostering Financial Literacy and Investor awareness among the Investment public. This initiative seeks to empower individuals with essential knowledge about basic concepts of savings and Investment. By equipping potential investors with the necessary skills and insights, the regulator aims to enhance financial literacy and promote informed decision-making. This exam aims to empower prospective investors, enabling them to make informed choices and navigate the complexities of financial markets effectively. 2.Who can take the SEBI Investor Awareness Test (Level 1)? Anyone who is keen on learning about the Indian Financial Markets may take the exam. There is no eligibility requirement with regards to age as well as educational qualification to take the SIAT exam. 3.How can I register for the SEBI Investor Awareness Test (Level 1)? To register for SEBI Investor Awareness Test, candidate needs to fill in the Online Registration Form available at https://siat.nism.ac.in/. You need to click on “Register” and fill the following details at the time of Registration: 1.Full Name (SAME AS AADHAR) 2.Mobile number 3.Date of Birth 4.State 5.District 6.Highest Educational Qualification (Completed). 7.Category of Applicant : (options as per below) a) College Students (in case of college students, you will have below more fields, please select as applicable) • University Name (if not available in the drop down the select “Others”) • ",
+          "desc": "ABOUT TEST STUDY MATERIAL CONTACT FAQ Previous Next Don't have an account? Register Login (If already registered) Login ID Password Login Forgot Password? About Test Securities and Exchange Board of India (SEBI) in association with National Institute of Securities Markets (NISM) has introduced this examination with an aim of fostering Financial Literacy and Investor awareness in Indian Securities Markets. This initiative seeks to empower individuals with essential knowledge about basic concepts of savings and Investment. By equipping potential investors with the necessary skills and insights, the regulator aims to enhance financial literacy and promote informed decision-making. The exam objectives are as follows: Develop a foundational understanding of Basic concepts of Finance, i.e Saving, Investment, Budgeting, Inflation etc. Information about various Government Schemes Explore the structure of securities markets, including primary and secondary markets. Know the role of stock exchanges, depositories, and regulatory bodies. Learn about risks associated with Investment such as credit risk, market risk, and liquidity risk. Understand risk management concepts, i.e. hedging and diversification. Recognize the importance of due diligence, ethical behavior, and transparency in investment practices. Familiarize investors with their rights and responsibilities, disclosure requirements, and dispute resolution mechanisms. This exam aims to empower prospective investors, enabling them to make informed choices and navigate the complexities of financial markets effectively. Study Material Contact Us NISM Plot No. IS 1 & IS 2, Patalganga Industrial Area, Mohopada, Rasayani, District Raigad, Near Navi Mumbai, Maharashtra - 410222 8080806476 certification@nism.ac.in FAQ Please click here to see the FAQ in English Copyright ©2026. All rights reserved by National Institute Of Securities Markets",
           "link": "https://siat.nism.ac.in/",
           "summary": "This document is not a regulation, rule change, or financial filing in the usual compliance sense; it is an FAQ-style description of the SEBI Investor Awareness Test (Level 1), a financial literacy exam jointly introduced by SEBI and NISM to promote basic investor education and informed decision-making. It states that **anyone interested in learning about Indian financial markets may take the exam**, with **no age limit and no educational qualification requirement** for eligibility, so there are no gating criteria that would prevent general staff or trainees from participating if the organization chooses to encourage it.\n\nFor registration, the candidate must complete the **online form at https://siat.nism.ac.in/** and click **“Register”**. The document requires the registrant to enter information **exactly as per Aadhaar** for the **full name**, along with **mobile number, date of birth, state, district, highest educational qualification (completed), and applicant category**. It specifically notes that if the applicant is a **college student**, additional fields will appear, including **university name** (with “Others” selected if the university is not listed) and related student details; the excerpt cuts off after “University Name,” so the remaining fields are not visible here. No deadlines, fees, passing marks, exam dates, or other time-bound compliance obligations are provided in the text excerpt, and no corporate entity-specific obligations are imposed beyond the general registration steps described above.",
           "summarySource": "desc",
@@ -11018,7 +11006,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151852751,
+      "ts": 1798167275395,
       "ok": true,
       "newCount": 0
     },
@@ -11047,7 +11035,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151854570,
+      "ts": 1798167277108,
       "ok": true,
       "newCount": 0
     },
@@ -11239,7 +11227,7 @@
           "year": 2026,
           "cat": "Orders",
           "title": "Adjudication Order in the matter of inspection of IIFL Capital Services Limited",
-          "desc": "Adjudication Order in the matter of inspection of IIFL Capital Services Limited Oct 13, 2026| Orders : Orders of AO Adjudication Order in the matter of inspection of IIFL Capital Services Limited",
+          "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/oct-2026/adjudication-order-in-the-matter-of-inspection-of-iifl-capital-services-limited_105198.html",
           "isNew": false
         },
@@ -11319,7 +11307,7 @@
           "year": 2026,
           "cat": "Orders",
           "title": "Adjudication Order in respect of Madhukar Dubey and its proprietorship firm viz. Magnum Industrial Corporation in the matter of IPO of Channel Nine Entertainment Ltd.",
-          "desc": "Adjudication Order in respect of Madhukar Dubey and its proprietorship firm viz. Magnum Industrial Corporation in the matter of IPO of Channel Nine Entertainment Ltd. Sep 28, 2026| Orders : Orders of AO Adjudication Order in respect of Madhukar Dubey and its proprietorship firm viz. Magnum Industrial Corporation in the matter of IPO of Channel Nine Entertainment Ltd.",
+          "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/sep-2026/adjudication-order-in-respect-of-madhukar-dubey-and-its-proprietorship-firm-viz-magnum-industrial-corporation-in-the-matter-of-ipo-of-channel-nine-entertainment-ltd-_104766.html",
           "isNew": false
         },
@@ -14054,7 +14042,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151894163,
+      "ts": 1798167314957,
       "ok": true,
       "newCount": 0
     },
@@ -14326,7 +14314,7 @@
           "year": 2026,
           "cat": "Notifications",
           "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-          "desc": "RBI/2026-27/326 FIDD.CO.LBS.BC.No.13/02.08.001/2026-27 December 9, 2026 The Chairman / Managing Director & Chief Executive Officer Lead Bank concerned Madam/ Dear Sir, Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district Please refer to the circular No. FIDD.CO.LBS.BC.No.12/02.08.001/2026-27 dated October 26, 2026 on the assignment of Lead Bank (LB) responsibility in the re-organised districts of the National Capital Territory of Delhi (NCT of Delhi). 2. In continuation of the same, the Lead Bank responsibility in respect of the district of North East Delhi stands modified as below: Sr. No Name of District Existing Lead Bank District Working Code Newly Assigned Lead Bank 1. North East Delhi Punjab National Bank 366 Canara Bank 3. There is no change in the Lead Banks of other districts in the NCT of Delhi. Yours faithfully, (Nisha Nambiar) Chief General Manager-in-Charge",
+          "desc": "",
           "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13781&amp;Mode=0",
           "isNew": false
         },
@@ -14381,7 +14369,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151896600,
+      "ts": 1798167317543,
       "ok": true,
       "newCount": 0
     },
@@ -17787,7 +17775,7 @@
           "year": 2026,
           "cat": "Master Directions",
           "title": "Reserve Bank of India (Payments Banks – Digital Payment Security Controls) Directions, 2026 (Updated as on October 01, 2026)",
-          "desc": "� Reserve Bank of India � , � , � , - , 20 , , , -400 005 : 022-2216 1816 - : csite@rbi.org.in Department of Supervision, Reserve Bank of India, Central Office, Maker Tower-E, 20 th floor, Cuffe Parade, Colaba, Mumbai- 400 005 Tel: 022- 2216 1816 Email: csite@rbi.org.in � � RBI/DoS/2026-27/429 DoS.CO.CSITEG.23/31.01.015/2026-27 July 31, 2026 Reserve Bank of India (Payments Banks – Digital Payment Security Controls) Directions, 2026 (Updated as on October 01, 2026) Table of Contents Chapter I - Preliminary ............................................................................................. 2 A. Short Title and Commencement ..................................................................... 2 B. Applicability ..................................................................................................... 2 C. Definitions ........................................................................................................ 2 Chapter II - Role of the Board .................................................................................. 5 A. Board Approved Policies ................................................................................ 5 Chapter III - General Controls ................................................................................. 6 A. Governance and Management of Security Risks .......................................... 6 B. Other Generic Security Controls .................................................................. 10 C. Application Security Life Cycle .................................................................... 11 D. Authentication Framework ............................................................................ 14 E. Fraud Risk Management ............................................................................... 16 F. Reconciliation Mechanism ............................................................................ 17 G. Customer Protection, Awareness and Grievance Redressal Mechanism . 18 Chap",
+          "desc": "",
           "link": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13624",
           "summary": "This RBI direction, issued on **31 July 2026** as **RBI/DoS/2026-27/429** and titled **“Reserve Bank of India (Payments Banks – Digital Payment Security Controls) Directions, 2026,”** sets mandatory digital payment security and fraud-control requirements for **payments banks**. The document states that it applies to payments banks and is organized around board governance, general security controls, internet banking security, and related customer-protection obligations. The practical effect is that affected banks must align their digital payment systems and controls to RBI-prescribed security standards, with formal board oversight rather than ad hoc operational handling.\n\nAt the governance level, the **Board of Directors** must approve policies covering security risk management and ensure that security controls are embedded into the bank’s operating framework. The directions require a defined governance structure for identifying, assessing, monitoring, and mitigating security risks connected to digital payment activity, with management accountable for implementation. This means compliance teams should expect board-approved documentation, periodic review of controls, and demonstrable oversight of cyber/security risk in digital channels.\n\nThe document also establishes broad **general controls** for digital payment operations, including requirements around secure system design, application security life-cycle controls, authentication, fraud-risk management, reconciliation, customer protection, awareness, and grievance redressal. In substance, these controls are meant to reduce unauthorized transactions, prevent and detect fraud, ensure transaction integrity, and provide customers with a clear escalation path when issues arise. Compliance teams should treat these as operational obligations that likely require documented procedures, evidence of testing/monitoring, and incident handling processes across digital payment products and internet banking channels.\n\nBecause the excerpt provided ends at the start of the **Internet Banking Security** chapter, the specific technical thresholds, deadlines, implementation timelines, or any exemptions are not visible in the text supplied. Based on the available content, the key compliance takeaway is that payments banks must have board-approved security governance and end-to-end digital payment security controls, backed by fraud management, reconciliation, and customer grievance mechanisms, and should review the full circular for any detailed technical standards or phased compliance dates contained in the later chapters.",
           "summarySource": "desc",
@@ -17986,7 +17974,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151899703,
+      "ts": 1798167320372,
       "ok": true,
       "newCount": 0
     },
@@ -18005,7 +17993,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151901887,
+      "ts": 1798167322874,
       "ok": true,
       "newCount": 0
     },
@@ -18238,7 +18226,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151904158,
+      "ts": 1798167325916,
       "ok": true,
       "newCount": 0
     },
@@ -18495,7 +18483,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151915127,
+      "ts": 1798167335927,
       "ok": true,
       "newCount": 0
     },
@@ -18807,7 +18795,7 @@
           "year": 2025,
           "cat": "Circular",
           "title": "Frequently Asked Questions (FAQs) on Applicability of the Industry Standards on “Minimum information to be provided for Review of the Audit Committee and Shareholders for Approval of Related Party Transaction (RPT)”",
-          "desc": "National Stock Exchange of India Circular Department: Listing Circular Ref. No.: NSE/CML/2025/36 Date: September 04, 2025 To, All Listed Entities Subject: Frequently Asked Questions (FAQs) on Applicability of the Industry Standards on “Minimum information to be provided for Review of the Audit Committee and Shareholders for Approval of Related Party Transaction (RPT)” Dear Sir / Madam, This has reference to SEBI Circular No. SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/93 dated June 26, 2025, with respect to the Industry Standards on Minimum information to be provided for review of the audit committee and shareholders for approval of a related party transaction. In this connection, Frequently Asked Questions (FAQS) on the Industry Standards on “Minimum information to be provided for Review of the Audit Committee and Shareholders for Approval of Related Party Transaction (RPT)”, are enclosed for your reference and necessary action. The copy of the circular is also available on the NSE website (www.nseindia.com) Yours Faithfully For National Stock Exchange of India Ltd. Saba Curtay Chief Manager- Listing Compliance Encl: 1. Frequently Asked Questions (FAQs) on the Industry Standards on “Minimum information to be provided for Review of the Audit Committee and Shareholders for Approval of Related Party Transaction (RPT)”. Frequently Asked Questions on the RPT Industry Standards 1. Does the RPT Industry Standards replace all previous RPT disclosure formats as prescribed under Section III-B of Master Circular for compliance with the provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 by listed entities dated 11 th November, 2024 (“Master Circular”)? Yes. It substitutes the disclosure requirement as specified in the Section III-B of the Master Circular from the specified date. If a particular part of the RPT Industry Standards is inconsistent with subsequent amendments in the LODR Regulations and/or SEBI Circular",
+          "desc": "",
           "link": "https://nsearchives.nseindia.in//web/circular/2025-09/NSE_Circular_04092025_20250904192918.pdf",
           "isNew": false
         },
@@ -21502,7 +21490,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151919353,
+      "ts": 1798167338303,
       "ok": true,
       "newCount": 0
     },
@@ -21709,7 +21697,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151922521,
+      "ts": 1798167341558,
       "ok": true,
       "newCount": 0
     },
@@ -21916,7 +21904,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151925850,
+      "ts": 1798167344692,
       "ok": true,
       "newCount": 0
     },
@@ -22123,7 +22111,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151929235,
+      "ts": 1798167347881,
       "ok": true,
       "newCount": 0
     },
@@ -22180,7 +22168,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151943016,
+      "ts": 1798167360228,
       "ok": true,
       "newCount": 0
     },
@@ -22237,7 +22225,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798151948124,
+      "ts": 1798167365199,
       "ok": true,
       "newCount": 0
     },
@@ -22278,7 +22266,7 @@
           "date": "21 Feb 2024",
           "year": 2024,
           "cat": "Orders",
-          "title": "List of Claim SRNs liable for rejection under rule 7(3) where company has not filed any VR | 1 MB",
+          "title": "List of Claim SRNs liable for rejection under rule 7(7) where company has not filed revised VR | 683 KB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
           "isNew": false
@@ -22288,13 +22276,13 @@
           "date": "21 Feb 2024",
           "year": 2024,
           "cat": "Orders",
-          "title": "List of Claim SRNs liable for rejection under rule 7(7) where company has not filed revised VR | 683 KB",
+          "title": "List of Claim SRNs liable for rejection under rule 7(3) where company has not filed any VR | 1 MB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
           "isNew": false
         }
       ],
-      "ts": 1798151952986,
+      "ts": 1798167370084,
       "ok": true,
       "newCount": 0
     },
@@ -22325,29 +22313,76 @@
           "isNew": false
         }
       ],
-      "ts": 1798151965955,
+      "ts": 1798167382622,
       "ok": true,
       "newCount": 0
     },
     "MCA_1": {
       "rows": [],
-      "ts": 1798151986559,
+      "ts": 1798167400352,
       "ok": true
     },
     "MCA_2": {
       "rows": [],
-      "ts": 1798152006065,
+      "ts": 1798167420693,
       "ok": true
     },
     "MCA_3": {
       "rows": [],
-      "ts": 1798152025479,
+      "ts": 1798167439247,
       "ok": true
     },
     "MCA_4": {
-      "rows": [],
-      "ts": 1798152047177,
-      "ok": true
+      "rows": [
+        {
+          "sr": 1,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 42(6) r/w 42(10) of Companies Act, 2013 In the matter of M/s. Chiraharit LTD |\n                                    \n                                        67 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#"
+        },
+        {
+          "sr": 2,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.UJWALA DEVELOPERS PRIVATE LIMITED |\n                                    \n                                        35 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#"
+        },
+        {
+          "sr": 3,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s.SUTARA ROADS & INFRA LIMITED |\n                                    \n                                        59 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#"
+        },
+        {
+          "sr": 4,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s.STANLEY OEM SOFAS LIMITED |\n                                    \n                                        34 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#"
+        },
+        {
+          "sr": 5,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 134 of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        24 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#"
+        }
+      ],
+      "ts": 1798167450369,
+      "ok": true,
+      "newCount": 0
     },
     "NFRA_0": {
       "rows": [
@@ -22424,7 +22459,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152050109,
+      "ts": 1798167453521,
       "ok": true,
       "newCount": 0
     },
@@ -22575,7 +22610,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152051602,
+      "ts": 1798167455048,
       "ok": true,
       "newCount": 0
     },
@@ -22714,7 +22749,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152053092,
+      "ts": 1798167456581,
       "ok": true,
       "newCount": 0
     },
@@ -22863,7 +22898,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152054593,
+      "ts": 1798167458104,
       "ok": true,
       "newCount": 0
     },
@@ -23070,7 +23105,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152061141,
+      "ts": 1798167464994,
       "ok": true,
       "newCount": 0
     },
@@ -23277,7 +23312,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152066963,
+      "ts": 1798167471325,
       "ok": true,
       "newCount": 0
     },
@@ -26810,7 +26845,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798152069426,
+      "ts": 1798167473701,
       "ok": true,
       "newCount": 0
     }
