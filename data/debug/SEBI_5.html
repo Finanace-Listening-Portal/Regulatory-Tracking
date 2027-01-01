@@ -36,11 +36,9 @@
         <script src="https://www.sebi.gov.in/js/css3-mediaqueries.js"></script>
         <link rel="stylesheet" href="https://www.sebi.gov.in/css/ie.css" type="text/css" media="all" />
         <![endif]-->
-        <link rel="stylesheet" href="https://www.sebi.gov.in/css/a11y-fixes.css" type="text/css" media="all" />
-        <script type="text/javascript" src="https://www.sebi.gov.in/js/a11y-fixes.js" defer></script>
     </head>
     <body id="mainContainer" onload="javascript:setMenuClass();">
-    <form name="homeForm" method="post" action="/sebiweb/home/HomeAction.do;jsessionid=27B0C113F9C8260A76E93E7AD502F59F" class="form-horizontal" onsubmit="return false;">
+    <form name="homeForm" method="post" action="/sebiweb/home/HomeAction.do" class="form-horizontal" onsubmit="return false;">
         <input type="hidden" name="sid" value="2">
         <input type="hidden" name="ssidhidden" value="11" />
         <input type="hidden" name="smidhidden" value="0" />
@@ -73,9 +71,9 @@
             <nav class="cfc-main-header" aria-label="breadcrumb">
                 <ol class="cfc-breadcrumb" id="brdcrm">
                     <li><a href="https://www.sebi.gov.in/index.html">Home</a> </li>
-                    <li role="none"><span aria-hidden="true">&raquo;</span></li>
+                    <li><span aria-hidden="true">&raquo;</span></li>
                     <li><a href="https://www.sebi.gov.in/enforcement.html">Enforcement</a></li>
-                    <li role="none"><span aria-hidden="true">&raquo;</span></li>
+                    <li><span aria-hidden="true">&raquo;</span></li>
                     
                         <li class="active_page">Clarifications on Insider Trading</li>
                     
@@ -86,21 +84,21 @@
                     <section id="inside-menu" class="department-news news-detail">
                         <div class="">
                             <div class="aside stickem">
-                                <nav id="nav-main" aria-label="Enforcement">
-                                    <header class="mob_hide" role="none">
+                                <nav id="nav-main">
+                                    <header class="mob_hide">
                                         <h2>Enforcement</h2>
                                         <span id="triangle">&nbsp;</span><span id="arrow">&nbsp;</span>
                                     </header>
-                                    <header class="hide_filter" role="none">
+                                    <header class="hide_filter">
                                         <input type="hidden" id="expcoll" value="1">
-                                        <a role="button" tabindex="0" aria-expanded="false" aria-controls="1" onclick="expand_collapse();">
+                                        <a onclick="javascript: expand_collapse();">
                                             <span class="font-green panel-title filter_text">Enforcement</span>
-                                            <span id="1_arrows" class="filter_arrow" aria-hidden="true">▼</span>
+                                            <span id="1_arrows" class="filter_arrow">▼</span>
                                         </a>
                                     </header>
                                     <div id="1" class="scroll-div clearfix cssmenu">
-                                        <aside class="sidebar" role="none">
-                                            <nav class="sidebar-nav" role="none">
+                                        <aside class="sidebar">
+                                            <nav class="sidebar-nav">
                                                 <ul class="metismenu" id="auto-collapse-menu-demo">
                                                     <script type='text/javascript' src="https://www.sebi.gov.in/js/2.js"></script>
                                                 </ul>
@@ -123,9 +121,9 @@
                         <div class="social-share clearfix">
                             <section class="main_section">
                                 <h2 class="title_name">
-                                    <a class="arrows font-green accordion_up user_module search-btn" href="javascript:expand_collapse_search('2');" role="button" aria-expanded="true" aria-controls="2">
+                                    <a class="arrows font-green accordion_up user_module search-btn" href="javascript:expand_collapse_search('2');">
                                         <span class="font-green panel-title">Search</span>
-                                        <span id="2_search" aria-hidden="true">&#9660;</span>
+                                        <span id="2_search">&#9660;</span>
                                     </a>
                                 </h2>
                                 <div id="2" class="main_full search_main">
@@ -144,14 +142,14 @@
                                         <div class="input-group date from_date">
                                             <input type="text" name="fromDate" maxlength="10" value="" style="width:100% !important;" class="form-control input_date input-group-addon" id="fromDate">
                                             <script type="text/javascript">
-                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('fromDate').setAttribute('aria-label', 'From Date (DD-MM-YYYY)');
+                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
                                             </script>                                            
                                         </div>
                                         <span class="to_date"><label for="toDate">To</label></span>
                                         <div class="input-group date from_date">
                                             <input type="text" name="toDate" maxlength="10" value="" style="width:100% !important;" class="form-control input_date input-group-addon" id="toDate">
                                             <script type="text/javascript">
-                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('toDate').setAttribute('aria-label', 'To Date (DD-MM-YYYY)');
+                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY');
                                             </script>
                                         </div>
                                     </div>
@@ -162,7 +160,7 @@
                                         
                                             <label class="lable_value" for="ssid">Sub Section</label>
                                             <div class="select_sub_section report_sub_section" id="ss_div">                                        
-                                                <select name="ssid" onchange="javascript: fillSubSectionMenu();" class="f_control" id="ssid" title="Sub Section"><option value="-1">-- All Sub Section --</option>
+                                                <select name="ssid" onchange="javascript: fillSubSectionMenu();" class="f_control" id="ssid"><option value="-1">-- All Sub Section --</option>
 <option value="9">Orders</option>
 <option value="10">Informal Guidance</option>
 <option value="11" selected="selected">Clarifications on Insider Trading</option>
@@ -216,12 +214,12 @@
                             <div class="pagination_inner">
                                 <p>1 to 2 of 2 records</p>
                             </div>
-                            <div class="pagination_outer" role="navigation" aria-label="Pagination">
+                            <div class="pagination_outer">
                                 <ul>
                                     
                                     
                                     
-                                                <li><a class="active" href="#" aria-current="page" aria-label='Page 1'>1</a></li>
+                                                <li><a class="active" href="#" alt='Page 1'>1</a></li>
                                     
                                     
                                     
@@ -244,13 +242,13 @@
                                 <tr role='row' class='odd'>
                                     <td>Nov 05, 2026</td>
                                     
-                                    <td><a href="https://www.sebi.gov.in/enforcement/clarifications-on-insider-trading/nov-2026/comprehensive-faqs-on-sebi-pit-regulations-2015_105787.html"  target="_blank" title="Comprehensive FAQs on SEBI (PIT) Regulations, 2015" class="points"> Comprehensive FAQs on SEBI (PIT) Regulations, 2015</a>
+                                    <td><a href="https://www.sebi.gov.in/enforcement/clarifications-on-insider-trading/nov-2026/comprehensive-faqs-on-sebi-pit-regulations-2015_105787.html"  target="_blank" rel="noopener" title="Comprehensive FAQs on SEBI (PIT) Regulations, 2015" class="points"> Comprehensive FAQs on SEBI (PIT) Regulations, 2015</a>
                                 </tr>
 
                                 <tr role='row' class='odd'>
                                     <td>Oct 13, 2026</td>
                                     
-                                    <td><a href="https://www.sebi.gov.in/enforcement/clarifications-on-insider-trading/oct-2026/compilation-of-informal-guidance-relating-to-sebi-pit-regulations-2015-for-the-period-oct-2015-sept-2026_64336.html"  target="_blank" title="Compilation of Informal Guidance relating to SEBI (PIT) Regulations, 2015 for the period Oct 2015- Sept 2026" class="points"> Compilation of Informal Guidance relating to SEBI (PIT) Regulations, 2015 for the period Oct 2015- Sept 2026</a>
+                                    <td><a href="https://www.sebi.gov.in/enforcement/clarifications-on-insider-trading/oct-2026/compilation-of-informal-guidance-relating-to-sebi-pit-regulations-2015-for-the-period-oct-2015-sept-2026_64336.html"  target="_blank" rel="noopener" title="Compilation of Informal Guidance relating to SEBI (PIT) Regulations, 2015 for the period Oct 2015- Sept 2026" class="points"> Compilation of Informal Guidance relating to SEBI (PIT) Regulations, 2015 for the period Oct 2015- Sept 2026</a>
                                 </tr>
 
                                     </tbody>
@@ -261,12 +259,12 @@
                             <div class="pagination_inner">
                                 <p>1 to 2 of 2 records</p>
                             </div>
-                            <div class="pagination_outer" role="navigation" aria-label="Pagination">
+                            <div class="pagination_outer">
                                 <ul>
                                     
                                     
                                     
-                                    <li><a class="active" href="#" aria-current="page" aria-label="Page 1">1</a></li>
+                                    <li><a class="active" href="#">1</a></li>
                                     
                                     
                                     
